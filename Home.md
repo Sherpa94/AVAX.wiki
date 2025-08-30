@@ -1,7 +1,6 @@
-Paleoevent is een bedrijf dat avontuurlijke en toeristische programma’s van een a twee weken
-aanbiedt in alle seizoenen. De avontuurlijke programma's verschillen afhankelijk van het seizoen, het
-weer en de periode. Deze programma's omvatten ook wedstrijden en activiteiten. Sommige
-programma's zijn bedoeld voor volwassenen, terwijl andere een hoge fysieke conditie vereisen.
+Paleoevent is een bedrijf dat avontuurlijke en toeristische programma’s
+aanbiedt. Deze programma's omvatten ook wedstrijden en activiteiten. Sommige
+programma's zijn bedoeld voor liefhebbers, terwijl andere een hoge fysieke conditie vereisen.
 - Wat moet de webapp doen ?
 De webapp moet op een duidelijke manier de verschillende programma's uitleggen en nuttige
 informatie verstrekken zoals de inhoud van het programma, de periode, de prijzen en andere
