@@ -1,21 +1,36 @@
-Paleoevent is een bedrijf dat avontuurlijke en toeristische programma’s
-aanbiedt. Deze programma's omvatten ook wedstrijden en activiteiten. Sommige
-programma's zijn bedoeld voor liefhebbers, terwijl andere een hoge fysieke conditie vereisen.
-- Wat moet de webapp doen ?
-De webapp moet op een duidelijke manier de verschillende programma's uitleggen en nuttige
-informatie verstrekken zoals de inhoud van het programma, de periode, de prijzen en andere
-relevante informatie. Evenals de mogelijkheid om direct te boeken en te betalen.
-- Voor wie is de webapp is bedoeld?
-Dit kan een breed publiek zijn, waaronder avontuurlijke reizigers, natuurliefhebbers, gezinnen met
-kinderen en individuele reizigers die op zoek zijn naar spannende en unieke avonturen.
-- Waarom ?
-Voor Paleoevent : biedt de app een extra platform om potentiële klanten te bereiken en hun
-diensten te promoten. Ze kunnen ook hun bereik vergroten en nieuwe klanten aantrekken.
-Voor de klanten : biedt de app het voordeel van gemak en flexibiliteit. Klanten kunnen de app
-gebruiken om informatie te krijgen over de verschillende programma's op elk gewenst moment en
-vanaf elke locatie boeken. Dit bespaart tijd en maakt het gemakkelijker om te plannen en te
-organiseren.
-Voor de gebruikers: Betere toegang tot informatie over avontuurlijke en toeristische programma's.
-Gebruikers kunnen de app gebruiken om de beschikbare programma's te bekijken, deze te filteren op
-basis van verschillende criteria. Dit kan hen helpen om beslissingen te nemen over het boeken van
-programma's die passen bij hun interesses, budget en planning.
+Paleoevent Web Application
+
+# Overview
+
+Paleoevent is an adventure and tourism company offering curated programs that include competitions and activities, ranging from family-friendly outings to high-intensity physical adventures.
+
+This web application (AVALANCHE) serves as a digital platform to showcase Paleoevent's offerings, providing users with a seamless way to discover, learn about, and book these experiences. It acts as a critical bridge between the company's services and a broad audience of potential customers.
+
+# Purpose & Goals
+
+For **Paleoevent**: To increase brand reach, promote services, acquire new customers, and provide a modern, efficient booking channel.
+
+For the **End-User**: To offer a convenient, centralized platform for discovering and booking adventures. Users can access detailed information, compare programs, and make secure bookings from anywhere, at any time.
+
+# Key Features
+
+Program Catalog: A clear and detailed display of all adventure programs, including content, duration, schedules, difficulty level, and pricing.
+
+Advanced Filtering & Search: Allows users to filter programs based on criteria such as date, duration, price, physical intensity, and target audience (e.g., families, individuals).
+
+Online Booking & Payment: A secure, integrated system for processing reservations and payments directly through the web app.
+
+Responsive Design: Ensures an optimal user experience across all devices (desktop, tablet, mobile).
+
+# Target Audience
+
+The application is designed for a wide range of users, including:
+
+Adventure travelers and outdoor enthusiasts
+
+Nature lovers and ecotourists
+
+Families seeking child-friendly activities
+
+Individual travelers looking for unique experiences
+
